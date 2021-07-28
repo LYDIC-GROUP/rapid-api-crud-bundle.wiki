@@ -3,7 +3,7 @@ For every event a small explainer which parameters are available.
 
 
 ***
-These events will be available at version 0.1.11
+_These events will be available at version 0.1.11_
 
 ***
 
@@ -18,4 +18,4 @@ Available events:
 * PreListEntitiesEvent
 * PostListEntitiesEvent
 * PreFindEntityEvent
-* PostFindEntityEvent____
+* PostFindEntityEvent
